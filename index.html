@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get Seen Site</title>
+<meta name="claude:search" content="Get Seen Site is a web design studio site where small businesses answer a few questions, upload photos and get a free one-page sample website generated in their browser, then pay to have it finished and hosted. It has a clean, Apple-style white and black design with smooth scrolling, a friendly mascot whose eyes follow the cursor, a pinned laptop and phone showcase, a portfolio of live client sites, pricing in Naira or US dollars and a FAQ. Like a website builder landing page or a luxury agency site with an instant site generator.">
+<meta name="description" content="Answer a few questions, add your photos and get a free sample website in under a minute. Love it? We finish it, host it and put it online for you.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Get Seen Site">
+<meta property="og:title" content="Get Seen Site: get seen on every screen">
+<meta property="og:description" content="Answer a few questions, add your photos and get a free sample website in under a minute.">
+<meta property="og:image" content="https://getseensite.com/assets/og.png">
+<meta property="og:url" content="https://getseensite.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://getseensite.com/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="artifact-thumbnail" href="assets/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap">
+<link rel="stylesheet" href="vendor/lenis.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#build">Skip to the free site builder</a>
+<canvas id="sparks" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Get Seen Site home">
+    <svg viewBox="0 0 40 40" width="26" height="26" aria-hidden="true"><rect x="3" y="5" width="34" height="32" rx="13" fill="#1d1d1f"/><ellipse cx="15" cy="21" rx="5" ry="6" fill="#fff"/><ellipse cx="25" cy="21" rx="5" ry="6" fill="#fff"/><circle cx="16" cy="22" r="2.6" fill="#0071e3"/><circle cx="26" cy="22" r="2.6" fill="#0071e3"/></svg>
+    <span>Get Seen Site</span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#how">How it works</a>
+    <a href="#work">Our work</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">Questions</a>
+  </nav>
+  <a class="btn btn-blue btn-sm mag" href="#build">Get my free site</a>
+</header>
+
+<!-- The mascot that stays in the corner -->
+<button type="button" class="dock" id="dock" aria-label="Build my free site">
+  <span class="dock-tip" aria-hidden="true">Build my free site</span>
+  <span class="mascot" data-name="dock" aria-hidden="true"></span>
+</button>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-in">
+      <span class="mascot mascot-hero" data-name="hero" aria-hidden="true"></span>
+      <p class="kicker"><span class="shiny">Free sample website in under a minute</span></p>
+      <h1 id="tagline">Get seen on every screen.</h1>
+      <p class="lede">Tell us about your business, add a few photos, and watch your new website build itself in front of you. Love it? We finish it to your taste, host it and put it online.</p>
+      <div class="row center">
+        <a class="btn btn-blue btn-lg mag" href="#build">Build my free site</a>
+        <a class="btn-link mag" href="#work">See our work <span aria-hidden="true">›</span></a>
+      </div>
+      <p class="fine">No payment and no sign-up to see your sample.</p>
+    </div>
+  </section>
+
+  <!-- SHOWCASE: devices grow as you scroll -->
+  <section class="showcase" id="showcase" aria-label="Sample websites made by the Get Seen Site builder">
+    <div class="stage">
+      <div class="devices">
+        <div class="laptop">
+          <div class="screen">
+            <div class="bar"><i></i><i></i><i></i><span id="demoUrl">adaskitchen.com</span></div>
+            <div class="frames">
+              <iframe id="demoA" title="Sample site preview" tabindex="-1" loading="lazy"></iframe>
+              <iframe id="demoB" title="Sample site preview" tabindex="-1" loading="lazy"></iframe>
+            </div>
+          </div>
+          <div class="base"></div>
+        </div>
+        <div class="phone">
+          <div class="notch"></div>
+          <iframe id="demoP" title="Sample site on a phone" tabindex="-1" loading="lazy"></iframe>
+        </div>
+      </div>
+      <div class="captions">
+        <p class="cap c1"><b>Made from six answers.</b> Your name, your words, your photos.</p>
+        <p class="cap c2"><b>Perfect on every screen.</b> Laptop, tablet and phone.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <section class="ticker" aria-label="Businesses we build for">
+    <div class="track" id="track">
+      <span>Salons</span><span>Restaurants</span><span>Boutiques</span><span>Law firms</span><span>Schools</span><span>Clinics</span><span>Bakeries</span><span>Barbers</span><span>Photographers</span><span>Churches</span><span>Gyms</span><span>Real estate</span><span>Caterers</span><span>Event planners</span>
+      <span aria-hidden="true">Salons</span><span aria-hidden="true">Restaurants</span><span aria-hidden="true">Boutiques</span><span aria-hidden="true">Law firms</span><span aria-hidden="true">Schools</span><span aria-hidden="true">Clinics</span><span aria-hidden="true">Bakeries</span><span aria-hidden="true">Barbers</span><span aria-hidden="true">Photographers</span><span aria-hidden="true">Churches</span><span aria-hidden="true">Gyms</span><span aria-hidden="true">Real estate</span><span aria-hidden="true">Caterers</span><span aria-hidden="true">Event planners</span>
+    </div>
+  </section>
+
+  <!-- STATEMENT + NUMBERS (dark) -->
+  <section class="dark statement">
+    <div class="wrap narrow">
+      <p class="say" id="say">Most customers look you up before they ever walk in. If they can’t find you online, they find someone else. <span class="grad">We make sure they find you.</span></p>
+    </div>
+    <div class="wrap stats">
+      <div class="stat"><b><span class="count" data-to="60">60</span><small> sec</small></b><span>to see your free sample</span></div>
+      <div class="stat"><b><span class="count" data-to="6">6</span></b><span>simple questions</span></div>
+      <div class="stat"><b>3–<span class="count" data-from="3" data-to="7">7</span><small> days</small></b><span>to go live on your own address</span></div>
+    </div>
+  </section>
+
+  <!-- HOW: bento -->
+  <section class="dark how" id="how">
+    <div class="wrap">
+      <h2 class="up">Online in four steps.<br><span class="soft">From “nobody can find us” to fully booked.</span></h2>
+      <div class="bento">
+        <article class="tile glow t1 up">
+          <span class="num">01</span>
+          <h3>Tell us about you</h3>
+          <p>Six quick questions about what you do, who you serve and how customers reach you.</p>
+          <div class="qs" aria-hidden="true"><span>What do you sell?</span><span>Where are you?</span><span>Your WhatsApp?</span></div>
+        </article>
+        <article class="tile glow t2 up">
+          <span class="num">02</span>
+          <h3>Add your photos</h3>
+          <p>Your shop, your products, your team. Straight from your phone.</p>
+          <div class="pics" aria-hidden="true"><i></i><i></i><i></i></div>
+        </article>
+        <article class="tile glow t3 up">
+          <span class="num">03</span>
+          <h3>See your free sample</h3>
+          <p>Your one-page website appears in seconds, with your name, words and pictures.</p>
+        </article>
+        <article class="tile glow t4 up">
+          <span class="num">04</span>
+          <h3>We finish and host it</h3>
+          <p>Pick a plan, tell us what to change, and we put it live on your own web address.</p>
+          <div class="addr" aria-hidden="true">yourbusiness.com</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUILDER -->
+  <section class="band build" id="build" aria-labelledby="buildTitle">
+    <div class="wrap">
+      <div class="build-head">
+        <h2 id="buildTitle" class="up">Build your free sample site.</h2>
+        <p>Answers stay on your device until you ask us to finish your site.</p>
+      </div>
+
+      <div class="wizard" id="wizard">
+        <div class="progress" aria-hidden="true"><i id="progBar"></i></div>
+        <ol class="crumbs" id="crumbs" aria-label="Builder steps"></ol>
+
+        <form id="wform" novalidate>
+          <!-- Step 1 -->
+          <fieldset class="step" data-step="0">
+            <legend>What kind of business do you run?</legend>
+            <div class="cats" id="cats" role="radiogroup" aria-label="Business type"></div>
+          </fieldset>
+
+          <!-- Step 2 -->
+          <fieldset class="step" data-step="1" hidden>
+            <legend>Tell us your name and what makes you special</legend>
+            <label for="bName">Business name</label>
+            <input id="bName" name="name" autocomplete="organization" placeholder="Ada's Kitchen" required maxlength="48">
+            <label for="bLine">In one sentence, what do you do best?</label>
+            <textarea id="bLine" name="line" rows="3" maxlength="180" placeholder="Home-style jollof, small chops and party trays, delivered hot across Abuja."></textarea>
+            <label for="bYears">How long have you been in business? <em>(optional)</em></label>
+            <select id="bYears" name="years">
+              <option value="">Prefer not to say</option>
+              <option>Just starting</option>
+              <option>1 to 2 years</option>
+              <option>3 to 5 years</option>
+              <option>6 to 10 years</option>
+              <option>Over 10 years</option>
+            </select>
+          </fieldset>
+
+          <!-- Step 3 -->
+          <fieldset class="step" data-step="2" hidden>
+            <legend>What do you sell or offer?</legend>
+            <p class="hint">Add up to six. Tap a suggestion or type your own and press Enter.</p>
+            <div class="tags" id="tags"></div>
+            <div class="tag-in">
+              <label class="sr" for="tagInput">Add a service or product</label>
+              <input id="tagInput" placeholder="Add a service or product" maxlength="40">
+              <button type="button" class="btn btn-blue" id="tagAdd">Add</button>
+            </div>
+            <div class="sugs" id="sugs"></div>
+            <label for="bWho">Who are your best customers? <em>(optional)</em></label>
+            <input id="bWho" name="who" maxlength="80" placeholder="Busy families, offices and party hosts">
+          </fieldset>
+
+          <!-- Step 4 -->
+          <fieldset class="step" data-step="3" hidden>
+            <legend>Where are you, and how do customers reach you?</legend>
+            <div class="grid2">
+              <div><label for="bCity">City and country</label><input id="bCity" name="city" autocomplete="address-level2" placeholder="Abuja, Nigeria" maxlength="60"></div>
+              <div><label for="bWa">WhatsApp number</label><input id="bWa" name="wa" type="tel" autocomplete="tel" placeholder="+234 803 555 0123" maxlength="20"></div>
+              <div><label for="bMail">Email <em>(optional)</em></label><input id="bMail" name="mail" type="email" autocomplete="email" placeholder="hello@adaskitchen.com" maxlength="80"></div>
+              <div><label for="bIg">Instagram <em>(optional)</em></label><input id="bIg" name="ig" placeholder="@adaskitchen" maxlength="120"></div>
+              <div><label for="bTt">TikTok <em>(optional)</em></label><input id="bTt" name="tt" placeholder="@adaskitchen" maxlength="120"></div>
+              <div><label for="bFb">Facebook page <em>(optional)</em></label><input id="bFb" name="fb" placeholder="facebook.com/adaskitchen" maxlength="120"></div>
+              <div><label for="bYt">YouTube <em>(optional)</em></label><input id="bYt" name="yt" placeholder="@adaskitchen" maxlength="120"></div>
+            </div>
+            <label for="bAddr">Street address <em>(optional)</em></label>
+            <input id="bAddr" name="addr" autocomplete="street-address" placeholder="12 Aminu Kano Crescent, Wuse 2" maxlength="140">
+            <div class="pick" id="pick">
+              <div class="pick-head"><b>Pin your location on the map</b><span>Search for your place, tap the map or use your current location. Customers get directions straight to your door.</span></div>
+              <div class="pick-bar">
+                <input id="mapQ" placeholder="Search a place, street or landmark" aria-label="Search the map" maxlength="120">
+                <button type="button" class="btn btn-blue btn-sm" id="mapGo">Search</button>
+                <button type="button" class="btn btn-quiet btn-sm" id="mapMe">Use my location</button>
+              </div>
+              <ul class="pick-res" id="mapRes" aria-label="Search results"></ul>
+              <div class="pick-map" id="pickMap" data-lenis-prevent aria-label="Map. Tap to place your pin."></div>
+              <p class="pick-cap" id="pickCap" aria-live="polite"></p>
+            </div>
+            <label for="bHours">Opening hours <em>(optional)</em></label>
+            <input id="bHours" name="hours" maxlength="60" placeholder="Mon to Sat, 9am to 7pm">
+          </fieldset>
+
+          <!-- Step 5 -->
+          <fieldset class="step" data-step="4" hidden>
+            <legend>Show us your business</legend>
+            <p class="hint">Add up to 6 photos of your shop, products, food or team. The first one becomes your big cover picture. You can also add your logo.</p>
+            <label class="drop" id="drop" for="photoIn">
+              <input id="photoIn" type="file" accept="image/*" multiple>
+              <svg class="up-ico" viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><rect x="6" y="10" width="36" height="28" rx="8" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="18" cy="21" r="3.5" fill="currentColor"/><path d="M8 34l11-10 8 7 6-5 9 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg>
+              <b>Drop photos here or tap to choose</b>
+              <span>JPG or PNG. We shrink them on your device so it stays fast.</span>
+            </label>
+            <ul class="thumbs" id="thumbs" aria-label="Chosen photos"></ul>
+            <div class="logo-row">
+              <label class="btn btn-quiet" for="logoIn">Add my logo <em>(optional)</em></label>
+              <input id="logoIn" type="file" accept="image/*" class="sr">
+              <span id="logoName" class="muted"></span>
+            </div>
+            <div class="vids-in" id="vidsIn">
+              <label for="vid0">Your trending videos <em>(optional)</em></label>
+              <p class="hint">Paste links to 3 or 4 of your most-watched videos from YouTube, TikTok, Instagram or Facebook. They show on your site so visitors can watch them.</p>
+              <div class="grid2">
+                <input id="vid0" data-vid="0" type="url" inputmode="url" placeholder="https://www.tiktok.com/@you/video/…" maxlength="300" aria-label="Video link 1">
+                <input id="vid1" data-vid="1" type="url" inputmode="url" placeholder="https://youtube.com/shorts/…" maxlength="300" aria-label="Video link 2">
+                <input id="vid2" data-vid="2" type="url" inputmode="url" placeholder="Video link 3" maxlength="300" aria-label="Video link 3">
+                <input id="vid3" data-vid="3" type="url" inputmode="url" placeholder="Video link 4" maxlength="300" aria-label="Video link 4">
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- Step 6 -->
+          <fieldset class="step" data-step="5" hidden>
+            <legend>Pick a look</legend>
+            <p class="hint">Choose the colours and feel. You can change everything later.</p>
+            <div class="pals" id="pals" role="radiogroup" aria-label="Colour palette"></div>
+            <div class="moods" id="moods" role="radiogroup" aria-label="Feel"></div>
+          </fieldset>
+
+          <div class="wnav">
+            <button type="button" class="btn btn-quiet" id="back">Back</button>
+            <span class="err" id="err" role="alert"></span>
+            <button type="button" class="btn btn-blue btn-lg mag" id="next">Next</button>
+          </div>
+        </form>
+
+        <!-- Generating -->
+        <div class="gen" id="gen" hidden aria-live="polite">
+          <span class="mascot mascot-gen" data-name="gen" aria-hidden="true"></span>
+          <ol id="genSteps"></ol>
+        </div>
+
+        <!-- Result -->
+        <div class="result" id="result" hidden>
+          <div class="result-head">
+            <div>
+              <h3>Here’s your free sample</h3>
+              <p class="muted" id="resultNote">This is a one-page sample. Your finished site gets your changes, more pages if you need them and your own web address.</p>
+            </div>
+            <div class="seg" role="group" aria-label="Preview size">
+              <button type="button" class="on" data-view="desk" aria-pressed="true">Computer</button>
+              <button type="button" data-view="mob" aria-pressed="false">Phone</button>
+            </div>
+          </div>
+          <div class="preview" id="preview" data-lenis-prevent>
+            <iframe id="out" title="Your sample website"></iframe>
+          </div>
+          <div class="row result-actions">
+            <button type="button" class="btn btn-blue btn-lg mag" id="claim">Finish and launch my site</button>
+            <button type="button" class="btn btn-quiet btn-lg" id="edit">Change my answers</button>
+            <button type="button" class="btn btn-quiet btn-lg" id="redo">Try another look</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="band work" id="work">
+    <div class="wrap">
+      <h2 class="up">Sites we’ve built and launched.</h2>
+      <p class="sub up">Both are live today. Have a look around.</p>
+      <div class="works">
+        <a class="work-card tilt up" href="https://www.reeyahshairplace.ng/" target="_blank" rel="noopener">
+          <div class="shot"><img src="assets/work-reeyah.webp" alt="Reeyah's Hairplace home page with a model wearing a burgundy wig" width="1120" height="700" loading="lazy"></div>
+          <div class="meta"><b>Reeyah’s Hairplace</b><span>Online wig shop with product pages, Naira checkout, wholesale pricing and WhatsApp orders.</span><em>reeyahshairplace.ng</em></div>
+        </a>
+        <a class="work-card tilt up" href="https://www.agulannalawfirm.com/" target="_blank" rel="noopener">
+          <div class="shot"><img src="assets/work-lawfirm.webp" alt="Obi Agulanna and Co Solicitors home page headed Counsel You Can Trust" width="1120" height="700" loading="lazy"></div>
+          <div class="meta"><b>Obi Agulanna &amp; Co Solicitors</b><span>Law firm site with online booking, a legal document shop, a blog and a contact form. Now showing on Google.</span><em>agulannalawfirm.com</em></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="band pricing" id="pricing">
+    <div class="wrap">
+      <div class="price-head">
+        <h2 class="up">Simple prices.<br><span class="soft">You own everything.</span></h2>
+        <div class="seg cur" role="group" aria-label="Currency">
+          <button type="button" class="on" data-cur="ngn" aria-pressed="true">₦ Naira</button>
+          <button type="button" data-cur="usd" aria-pressed="false">$ US dollars</button>
+        </div>
+      </div>
+      <div class="plans" id="plans"></div>
+      <ul class="terms">
+        <li><b>Free sample first.</b> You see your site before you pay anything.</li>
+        <li><b>Pay in two halves.</b> 50% to start the build, 50% before it goes live.</li>
+        <li><b>Ready in 3 to 7 days,</b> with one round of changes included.</li>
+        <li><b>Your name on everything.</b> Domain and hosting are paid at cost, in your name.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="band faq" id="faq">
+    <div class="wrap narrow">
+      <h2 class="up">Questions people ask.</h2>
+      <div id="faqs"></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="dark final">
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="wrap">
+      <span class="mascot mascot-final" data-name="final" aria-hidden="true"></span>
+      <h2>Your customers are searching right now.<br><span class="grad">Make sure they find you.</span></h2>
+      <a class="btn btn-light btn-lg mag" href="#build">Build my free site</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="#top"><svg viewBox="0 0 40 40" width="22" height="22" aria-hidden="true"><rect x="3" y="5" width="34" height="32" rx="13" fill="#1d1d1f"/><ellipse cx="15" cy="21" rx="5" ry="6" fill="#fff"/><ellipse cx="25" cy="21" rx="5" ry="6" fill="#fff"/><circle cx="16" cy="22" r="2.6" fill="#0071e3"/><circle cx="26" cy="22" r="2.6" fill="#0071e3"/></svg><span>Get Seen Site</span></a>
+    <p>Websites for small businesses, anywhere in the world.</p>
+    <p class="muted">© <span id="yr">2026</span> Get Seen Site · getseensite.com</p>
+  </div>
+</footer>
+
+<!-- Claim / checkout dialog -->
+<dialog id="claimDlg" data-lenis-prevent aria-labelledby="claimTitle">
+  <form method="dialog" id="claimForm">
+    <button class="x" value="cancel" aria-label="Close">×</button>
+    <h3 id="claimTitle">Let’s finish your site</h3>
+    <p class="muted">Pick a plan and tell us what you’d like changed. We’ll reply on WhatsApp or email with next steps.</p>
+    <div class="plan-pick" id="planPick" role="radiogroup" aria-label="Plan"></div>
+    <label for="cName">Your name</label>
+    <input id="cName" autocomplete="name" required maxlength="60">
+    <div class="grid2">
+      <div><label for="cWa">WhatsApp number</label><input id="cWa" type="tel" autocomplete="tel" maxlength="20"></div>
+      <div><label for="cMail">Email</label><input id="cMail" type="email" autocomplete="email" maxlength="80"></div>
+    </div>
+    <label for="cNotes">What should we change or add? <em>(optional)</em></label>
+    <textarea id="cNotes" rows="3" maxlength="600" placeholder="Make the cover photo my shop front, add a price list..."></textarea>
+    <label class="check"><input type="checkbox" id="cDomain"> I already own a web address (domain)</label>
+    <div class="sum" id="claimSum"></div>
+    <p class="err" id="claimErr" role="alert"></p>
+    <div class="row">
+      <button type="submit" value="send" class="btn btn-blue btn-lg" id="claimSend">Send my request</button>
+    </div>
+    <div class="sent" id="claimSent" hidden></div>
+  </form>
+</dialog>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/SplitText.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="generator.js"></script>
+<script src="mascot.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
