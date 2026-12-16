@@ -357,6 +357,7 @@
   <div class="wrap">
     <a class="brand" href="#top"><svg viewBox="0 0 40 40" width="22" height="22" aria-hidden="true"><rect x="3" y="5" width="34" height="32" rx="13" fill="#1d1d1f"/><ellipse cx="15" cy="21" rx="5" ry="6" fill="#fff"/><ellipse cx="25" cy="21" rx="5" ry="6" fill="#fff"/><circle cx="16" cy="22" r="2.6" fill="#0071e3"/><circle cx="26" cy="22" r="2.6" fill="#0071e3"/></svg><span>Get Seen Site</span></a>
     <p>Websites for small businesses, anywhere in the world.</p>
+    <p><a href="mailto:info@getseensite.com">info@getseensite.com</a></p>
     <p class="muted">© <span id="yr">2026</span> Get Seen Site · getseensite.com</p>
   </div>
 </footer>
@@ -366,13 +367,13 @@
   <form method="dialog" id="claimForm">
     <button class="x" value="cancel" aria-label="Close">×</button>
     <h3 id="claimTitle">Let’s finish your site</h3>
-    <p class="muted">Pick a plan and tell us what you’d like changed. We’ll reply on WhatsApp or email with next steps.</p>
+    <p class="muted">Pick a plan and tell us what you’d like changed. We’ll reply by email with next steps.</p>
     <div class="plan-pick" id="planPick" role="radiogroup" aria-label="Plan"></div>
     <label for="cName">Your name</label>
     <input id="cName" autocomplete="name" required maxlength="60">
     <div class="grid2">
-      <div><label for="cWa">WhatsApp number</label><input id="cWa" type="tel" autocomplete="tel" maxlength="20"></div>
-      <div><label for="cMail">Email</label><input id="cMail" type="email" autocomplete="email" maxlength="80"></div>
+      <div><label for="cMail">Email</label><input id="cMail" type="email" autocomplete="email" required maxlength="80"></div>
+      <div><label for="cWa">Phone number <em>(optional)</em></label><input id="cWa" type="tel" autocomplete="tel" maxlength="20"></div>
     </div>
     <label for="cNotes">What should we change or add? <em>(optional)</em></label>
     <textarea id="cNotes" rows="3" maxlength="600" placeholder="Make the cover photo my shop front, add a price list..."></textarea>

@@ -3,8 +3,7 @@
 const CONFIG = {
   tagline: 'Get seen on every screen.',
   highlight: 'seen',            // word in the tagline drawn in blue
-  studioEmail: 'info@getseensite.com', // primary way to receive requests
-  studioWhatsApp: '',           // secondary, digits only with country code, e.g. '2348035550123'. Empty = email only
+  studioEmail: 'info@getseensite.com', // where customer requests are sent (email only)
   // A "round" of changes = one list of changes sent together. Extra rounds are charged at extraRound.
   extraRound: {ngn: 20000, usd: 20},
   plans: [
@@ -838,10 +837,10 @@ $('#claimForm').addEventListener('submit', (e) => {
   if (sub !== 'send') return;
   e.preventDefault();
   const name = $('#cName').value.trim(), wa = $('#cWa').value.trim(), mail = $('#cMail').value.trim();
-  if (!name || (!wa && !mail)) { $('#claimErr').textContent = 'Add your name and a WhatsApp number or email.'; return; }
+  if (!name || !/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(mail)) { $('#claimErr').textContent = 'Add your name and email so we can reply.'; return; }
   $('#claimErr').textContent = '';
   const p = CONFIG.plans.find(x => x.id === plan);
-  const msg = [`New Get Seen Site request`, `Plan: ${p.name} (${fmt(p[cur], cur)})`, `Name: ${name}`, wa && `WhatsApp: ${wa}`, mail && `Email: ${mail}`,
+  const msg = [`New Get Seen Site request`, `Plan: ${p.name} (${fmt(p[cur], cur)})`, `Name: ${name}`, `Email: ${mail}`, wa && `Phone: ${wa}`,
     A.name && `Business: ${A.name}`, A.cat && `Type: ${(CATS.find(c => c.id === A.cat) || {}).label}`, A.city && `City: ${A.city}`,
     `Has a domain: ${$('#cDomain').checked ? 'yes' : 'no'}`, $('#cNotes').value.trim() && `Changes: ${$('#cNotes').value.trim()}`].filter(Boolean).join('\n');
   const box = $('#claimSent');
@@ -850,13 +849,8 @@ $('#claimForm').addEventListener('submit', (e) => {
     const mailto = `mailto:${CONFIG.studioEmail}?subject=${encodeURIComponent(`Website request: ${p.name} plan${A.name ? ' for ' + A.name : ''}`)}&body=${encodeURIComponent(msg)}`;
     ways.push(`<a class="btn btn-blue" href="${mailto}">Send by email</a>`);
   }
-  if (CONFIG.studioWhatsApp) {
-    const url = `https://wa.me/${CONFIG.studioWhatsApp}?text=${encodeURIComponent(msg)}`;
-    ways.push(`<a class="btn btn-quiet" href="${url}" target="_blank" rel="noopener">Send on WhatsApp</a>`);
-  }
   if (ways.length) {
-    const how = CONFIG.studioWhatsApp ? 'by email, or on WhatsApp if you prefer' : 'by email';
-    box.innerHTML = `<h4>Almost done</h4><p>Tap below to send your request to us ${how}. We’ll reply with payment details for your first half.</p><p style="margin-top:12px;display:flex;flex-wrap:wrap;gap:10px">${ways.join('')}</p>${CONFIG.studioEmail ? `<p style="margin-top:10px;font-size:14px;color:var(--grey)">Email not opening? Write to us at <a href="mailto:${CONFIG.studioEmail}">${CONFIG.studioEmail}</a>.</p>` : ''}`;
+    box.innerHTML = `<h4>Almost done</h4><p>Tap below to send your request to us by email. We’ll reply with payment details for your first half.</p><p style="margin-top:12px;display:flex;flex-wrap:wrap;gap:10px">${ways.join('')}</p>${CONFIG.studioEmail ? `<p style="margin-top:10px;font-size:14px;color:var(--grey)">Email not opening? Write to us at <a href="mailto:${CONFIG.studioEmail}">${CONFIG.studioEmail}</a>.</p>` : ''}`;
   } else {
     box.innerHTML = `<h4>Preview mode</h4><p>This preview doesn’t send requests yet. Once Get Seen Site is live, this button sends your request straight to us.</p>`;
   }
