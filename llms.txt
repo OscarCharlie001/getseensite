@@ -1,0 +1,33 @@
+# Get Seen Site
+
+> Get Seen Site builds websites for small businesses in Nigeria and worldwide. You answer a few questions, add photos, and get a free one-page sample website. If you want it finished and hosted, you pay to launch it on your own web address.
+
+Base URL: https://getseensite.com/
+
+Get Seen Site is at https://getseensite.com/. Contact is email only: info@getseensite.com.
+
+The free sample needs no payment and no sign-up. Answers stay on the visitor's device until they ask Get Seen Site to finish the site.
+
+Finished sites go live in 3 to 7 days after the first payment, with one round of changes included. Payment is 50% to start and 50% before launch. Domain and hosting are paid at cost, in the client's name.
+
+## Pages
+
+- [Home](https://getseensite.com/): Free sample builder, how it works, portfolio, pricing and questions
+- [Plain-text home](https://getseensite.com/index.md): The same facts in markdown
+- [Full notes](https://getseensite.com/llms-full.txt): Pricing, process, portfolio and questions in one file
+
+## Pricing
+
+- Starter: ₦120,000 or $120. A one-page site.
+- Business: ₦250,000 or $250. Up to 5 pages, cart, orders or bookings.
+- Online shop: ₦450,000 or $450. Product pages, checkout and WhatsApp orders.
+- Extra rounds of changes: ₦20,000 or $20 each.
+
+## Work already live
+
+- [Reeyah's Hairplace](https://www.reeyahshairplace.ng/): Online wig shop
+- [Obi Agulanna & Co Solicitors](https://www.agulannalawfirm.com/): Law firm site
+
+## Contact
+
+- Email: info@getseensite.com

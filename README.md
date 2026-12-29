@@ -10,6 +10,9 @@ Get seen on every screen. The website for getseensite.com: small businesses answ
 - `mascot.js`: the mascot whose eyes follow the cursor
 - `vendor/`: GSAP 3.15.1 (with ScrollTrigger and SplitText) and Lenis 1.3.30
 - `assets/`: favicon, link preview image, past work
+- `robots.txt`, `sitemap.xml`: search engine crawling
+- `llms.txt`, `llms-full.txt`, `index.md`: plain facts for AI search tools
+- `vercel.json`: content types for those files
 
 ## Run it
 

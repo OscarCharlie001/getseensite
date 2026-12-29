@@ -12,6 +12,8 @@ const CONFIG = {
     {id:'shop',name:'Online shop',ngn:450000,usd:450,rounds:3,blurb:'Sell online, day and night.',items:['Product pages and add to cart','Online checkout and WhatsApp orders','Owner admin for products, stock and orders','Training to run it yourself']}
   ],
   faqs: [
+    ['How does the free sample work?','You answer six questions, add photos from your phone, and a one-page sample appears in your browser. There is no payment and no sign-up to see it. If you like it, you pick a plan and email info@getseensite.com to finish and launch it.'],
+    ['Who is this for?','Small businesses anywhere, including salons, restaurants, shops, law firms, schools, clinics, churches, gyms and similar local businesses. Prices are shown in Naira and US dollars.'],
     ['Is the sample really free?','Yes. You answer the questions, add photos and see your sample site straight away. You only pay if you want us to finish it and put it online.'],
     ['Do I own my website?','Yes. Your web address and hosting are registered in your name and paid at cost, so you keep full control.'],
     ['How long does it take?','Most sites go live in 3 to 7 days after the first payment, including one round of changes.'],
