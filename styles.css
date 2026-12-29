@@ -250,6 +250,7 @@ input:focus,textarea:focus,select:focus{outline:0;border-color:var(--blue);box-s
 .plan li::before{content:"";position:absolute;left:0;top:4px;width:18px;height:18px;border-radius:50%;background:rgba(0,113,227,.12) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%230071e3' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/13px no-repeat}
 .plan.pop li::before{background-color:rgba(41,151,255,.25)}
 .terms{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.pricing .plan-note{margin-top:22px}
 .terms li{color:var(--grey);font-size:15px}
 .terms b{display:block;color:var(--ink)}
 @media(max-width:900px){.terms{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
